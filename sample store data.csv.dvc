@@ -1,0 +1,5 @@
+outs:
+- md5: e84c4c4d4e27c39769ddd5d15b633a49
+  size: 2078400
+  hash: md5
+  path: sample store data.csv
